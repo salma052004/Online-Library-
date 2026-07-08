@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion - Librairie Moderne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="highlight">Librairie</span>Moderne</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="auth-wrapper">
+    <div class="glass-card auth-card">
+      <h2>Connexion</h2>
+      <form id="signinForm">
+        <div class="input-group">
+          <input type="email" id="email" placeholder="Adresse Email" required />
+        </div>
+        <div class="input-group">
+          <input type="password" id="password" placeholder="Mot de passe" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
+      </form>
+      <a class="link" href="sign.html">Pas encore inscrit ? Créez un compte</a>
+    </div>
+  </div>
+
+  <script src="signin.js"></script>
+</body>
+</html>

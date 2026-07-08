@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscription - Librairie Moderne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="highlight">Librairie</span>Moderne</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="auth-wrapper">
+    <div class="glass-card auth-card">
+      <h2>Créer un compte</h2>
+      <form id="signupForm">
+        <div class="input-group">
+          <input type="text" id="name" name="name" placeholder="Nom complet" required />
+        </div>
+        <div class="input-group">
+          <input type="text" id="number" name="number" placeholder="Numéro de téléphone" required />
+        </div>
+        <div class="input-group">
+          <input type="email" id="email" name="email" placeholder="Adresse Email" required />
+        </div>
+        <div class="input-group">
+          <input type="password" id="password" name="password" placeholder="Mot de passe" required />
+        </div>
+        <div class="input-group">
+          <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirmer le mot de passe" required />
+        </div>
+        <div class="input-group">
+          <select id="country" name="country" required>
+            <option value="">Choisissez un pays</option>
+            <option value="Maroc">Maroc</option>
+            <option value="Algérie">Algérie</option>
+            <option value="Tunisie">Tunisie</option>
+            <option value="Libye">Libye</option>
+            <option value="Mauritanie">Mauritanie</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">S'inscrire</button>
+      </form>
+      <a class="link" href="signin.html">Déjà un compte ? Connectez-vous</a>
+    </div>
+  </div>
+
+  <script src="signup.js"></script>
+</body>
+</html>
